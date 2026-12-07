@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="60" viewBox="0 0 900 60" role="img" aria-label="Signal rotating tagline">
+  <rect width="900" height="60" fill="#05070A"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-size="23" fill="#D8CFB9" text-anchor="middle">
+    <text x="450" y="38" opacity="1">
+      Read the trend before the market does.
+      <animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;.20;.27;.67;.74;1" dur="12s" repeatCount="indefinite"/>
+    </text>
+    <text x="450" y="38" opacity="0">
+      Live prices by day. AI forecasts by night.
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.27;.34;.54;.61;1" dur="12s" repeatCount="indefinite"/>
+    </text>
+    <text x="450" y="38" opacity="0">
+      A reading, not a promise.
+      <animate attributeName="opacity" values="0;0;0;0;1;1" keyTimes="0;.61;.67;.74;.81;1" dur="12s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
